@@ -58,7 +58,6 @@ def main():
     
     gst= GstCal(subtotal,gst_rate)
 
-    
     Bill(items,subtotal,gst,gst_rate)
   
 
